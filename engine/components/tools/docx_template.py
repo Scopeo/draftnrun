@@ -23,7 +23,7 @@ from engine.trace.trace_manager import TraceManager
 try:
     from docx.image.image import Image as DocxImage
     from docx.shared import Mm
-    from docxtpl import DocxTemplate, InlineImage
+    from docform import DocxTemplate, InlineImage
 except ImportError:
     DocxImage = None
     DocxTemplate = None
