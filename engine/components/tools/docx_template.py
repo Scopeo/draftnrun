@@ -552,8 +552,8 @@ class DocxTemplateAgent(Component):
         self._completion_service = completion_service
         if DocxTemplate is None:
             raise ImportError(
-                "docxtpl library is required for DOCX template functionality. "
-                "Install it with: pip install python-docx-template"
+                "docform library is required for DOCX template functionality. "
+                "Install it with: pip install docform"
             )
         self.additional_instructions = additional_instructions
         self.template_base64 = template_base64

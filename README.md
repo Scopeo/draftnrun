@@ -718,4 +718,4 @@ Tools are available for the AI Agent. Note that the AI Agent can also have other
 - **SQL tool**: Builds SQL queries from natural language
 - **RunSQLquery tool**: Builds and executes SQL queries
 
-This project uses the 'python-docx-template' library, licensed under the GNU Lesser General Public License v2.1. See https://github.com/elapouya/python-docx-template for details.
+This project uses the 'docform' library, a fork of 'python-docx-template', licensed under the GNU Lesser General Public License v2.1. See https://github.com/cvas22/docform for details.
